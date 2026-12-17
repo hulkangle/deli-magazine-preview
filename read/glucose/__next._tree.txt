@@ -1,0 +1,5 @@
+:HL["/deli-magazine-preview/_next/static/css/ea792fa6fcc44c68.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"glucose","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"read","h":96,"c":"$Q2"}]]
+0:{"b":"3zmaTnQ6SK8czmkhbAGcW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
